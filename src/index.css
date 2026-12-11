@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  /* Corporate Industrial Tech + CV Olive Green Unified Palette */
+  --color-petrol-950: #061320;
+  --color-petrol-900: #0B1F33;
+  --color-petrol-800: #112C47;
+  --color-petrol-700: #193D5E;
+
+  --color-teal-700: #00666C;
+  --color-teal-600: #007F86;
+  --color-teal-500: #009AA1;
+
+  --color-turq-400: #2CD6BF;
+  --color-turq-500: #00C2A8;
+  --color-turq-600: #00A58F;
+
+  --color-olive-700: #465B17;
+  --color-olive-600: #587020;
+  --color-olive-500: #6F8D29;
+  --color-olive-400: #8FB339;
+
+  --color-amber-cta-400: #F7B47E;
+  --color-amber-cta-500: #F4A261;
+  --color-amber-cta-600: #E48A42;
+
+  --color-ice-50: #F4F7FA;
+  --color-ice-100: #E8EEF3;
+  --color-ice-200: #D5E0EA;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #E8EEF3;
+    color: #0B1F33;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@keyframes heroKenBurns {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.07) translate3d(-1.2%, -0.8%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+@keyframes slowGridDrift {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(48px, 48px, 0);
+  }
+}
+
+.animate-ken-burns {
+  animation: heroKenBurns 26s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-grid-drift {
+  animation: slowGridDrift 18s linear infinite;
+  will-change: transform;
+}
+
+.motion-paused,
+.motion-paused * {
+  animation-play-state: paused !important;
+}
+
+/* Engineering blueprint drafting textures */
+.blueprint-dark {
+  background-image:
+    linear-gradient(to right, rgba(143, 179, 57, 0.11) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 194, 168, 0.1) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.blueprint-light {
+  background-color: #E8EEF3;
+  background-image:
+    linear-gradient(to right, rgba(11, 31, 51, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(11, 31, 51, 0.045) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.glass-dark {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.09) 0%,
+    rgba(255, 255, 255, 0.04) 100%
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.card-lift {
+  transition:
+    transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card-lift:hover {
+  transform: translateY(-4px);
+  border-color: rgba(88, 112, 32, 0.5);
+  box-shadow: 0 22px 44px -24px rgba(11, 31, 51, 0.28);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

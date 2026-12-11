@@ -1,0 +1,8 @@
+{
+  "name": "Pro Ambiente Industrial",
+  "description": "Consultoría en seguridad, salud ocupacional, ergonomía, medio ambiente y cumplimiento normativo en Ensenada, Baja California. Solicita tu propuesta económica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
