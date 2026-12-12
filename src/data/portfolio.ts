@@ -92,13 +92,14 @@ export const MEDIA_ASSETS = {
   automationSystems: automationSystemsImg,
 } as const;
 
+export const UNIFIED_CONTACT_EMAIL = 'administracion@proambienteindustrial.com';
+
 export const TEAM_CONTACTS: TeamContact[] = [
   {
     id: 'alexandro',
     name: 'Ing. Alexandro Zumaya',
     specialty: 'Seguridad Industrial, Ambiental y Solicitudes de Propuesta',
-    email: 'alexandroivanzumayaaguilar@gmail.com',
-    secondaryEmail: 'alexza1980@outlook.com',
+    email: UNIFIED_CONTACT_EMAIL,
     whatsappDisplay: '+52 646 344 9168',
     whatsappDigits: '526463449168',
   },
@@ -106,7 +107,7 @@ export const TEAM_CONTACTS: TeamContact[] = [
     id: 'guillermo',
     name: 'Lic. Guillermo Carrillo',
     specialty: 'Gestión de Riesgos y Cumplimiento Normativo',
-    email: '3g.gestionderiesgos@gmail.com',
+    email: UNIFIED_CONTACT_EMAIL,
     whatsappDisplay: '+52 646 151 6002',
     whatsappDigits: '526461516002',
   },
@@ -114,18 +115,13 @@ export const TEAM_CONTACTS: TeamContact[] = [
     id: 'german',
     name: 'Dr. German Galindo Villasana',
     specialty: 'Salud Ocupacional, Ergonomía y Vigilancia Médica',
-    email: 'g13galindo@outlook.com',
+    email: UNIFIED_CONTACT_EMAIL,
     whatsappDisplay: '+52 646 385 8319',
     whatsappDigits: '526463858319',
   },
 ];
 
-export const ALL_CONTACT_EMAILS = [
-  'alexandroivanzumayaaguilar@gmail.com',
-  'alexza1980@outlook.com',
-  '3g.gestionderiesgos@gmail.com',
-  'g13galindo@outlook.com',
-] as const;
+export const ALL_CONTACT_EMAILS = [UNIFIED_CONTACT_EMAIL] as const;
 
 export const COMPANY_INFO = {
   name: 'Pro Ambiente Industrial',
@@ -137,8 +133,8 @@ export const COMPANY_INFO = {
   mapsUrl:
     'https://www.google.com/maps/search/?api=1&query=Edificio+Hub+Center%2C+Av.+Ray%C3%B3n+294%2C+Col.+Obrera%2C+Ensenada%2C+Baja+California',
   cvPdfUrl: MEDIA_ASSETS.cvPdf,
-  email: 'alexandroivanzumayaaguilar@gmail.com',
-  allEmails: ALL_CONTACT_EMAILS.join(','),
+  email: UNIFIED_CONTACT_EMAIL,
+  allEmails: UNIFIED_CONTACT_EMAIL,
   whatsappDisplay: '+52 646 344 9168',
   whatsappDigits: '526463449168',
 } as const;

@@ -342,7 +342,7 @@ export function ProposalForm({
                     >
                       {TEAM_CONTACTS.map((member) => (
                         <option key={member.id} value={member.id}>
-                          {member.name} — {member.whatsappDisplay} ({member.email})
+                          {member.name} — {member.whatsappDisplay}
                         </option>
                       ))}
                     </select>
@@ -723,7 +723,7 @@ export function ProposalForm({
           </div>
         </div>
 
-        {/* Full Specialist Directory — Dedicated to the Contacto Page (All 4 emails & 3 WhatsApp numbers) */}
+        {/* Full Specialist Directory — Dedicated to the Contacto Page */}
         <div className="mt-14 border-t border-white/60 pt-10">
           <div className="inline-block max-w-2xl rounded-2xl border border-white/85 bg-white/95 px-6 py-4 shadow-sm">
             <div className="flex items-center gap-2.5">
